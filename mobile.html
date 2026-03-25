@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobile Forensic Prompt Generator</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container">
+      <div class="logo">Forensic Prompt Generator</div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Product Tool</a>
+        <a href="mobile.html">Mobile Tool</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <div class="container">
+        <h1>Smartphone Forensic Review Prompt Generator</h1>
+        <p>
+          Generate an ultra-detailed engineering-grade forensic review prompt for a specific smartphone model.
+          This tool is designed to analyse the exact phone you choose, not to recommend alternatives.
+        </p>
+      </div>
+    </section>
+
+    <section class="generator-section">
+      <div class="container generator-grid">
+        <div class="form-panel">
+          <h2>Enter Smartphone Details</h2>
+
+          <form id="mobileForm">
+            <div class="form-group">
+              <label for="mobileBrand">Brand</label>
+              <select id="mobileBrand" name="mobileBrand">
+                <option value="">Select a mobile brand</option>
+                <option value="Samsung">Samsung</option>
+                <option value="Apple">Apple</option>
+                <option value="Xiaomi">Xiaomi</option>
+                <option value="Redmi">Redmi</option>
+                <option value="Poco">Poco</option>
+                <option value="Realme">Realme</option>
+                <option value="Vivo">Vivo</option>
+                <option value="Oppo">Oppo</option>
+                <option value="OnePlus">OnePlus</option>
+                <option value="Motorola">Motorola</option>
+                <option value="Google Pixel">Google Pixel</option>
+                <option value="Nothing">Nothing</option>
+                <option value="Infinix">Infinix</option>
+                <option value="Tecno">Tecno</option>
+                <option value="Itel">Itel</option>
+                <option value="Nokia">Nokia</option>
+                <option value="Asus">Asus</option>
+                <option value="Sony">Sony</option>
+                <option value="Huawei">Huawei</option>
+                <option value="Honor">Honor</option>
+                <option value="Lava">Lava</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="modelName">Model Name</label>
+              <input
+                type="text"
+                id="modelName"
+                name="modelName"
+                placeholder="Example: Galaxy A55 / iPhone 15 / Redmi Note 13 Pro"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="mobileExtraNotes">Extra Notes</label>
+              <textarea
+                id="mobileExtraNotes"
+                name="mobileExtraNotes"
+                rows="5"
+                placeholder="Optional: Mention any specific concerns such as heating, battery drain, green line risk, motherboard issue, long-term durability, camera consistency, software bugs, network stability, etc."
+              ></textarea>
+            </div>
+
+            <div class="button-group">
+              <button type="button" class="btn primary-btn" id="generateMobilePromptBtn">
+                Generate Prompt
+              </button>
+              <button type="reset" class="btn secondary-btn" id="clearMobileFormBtn">
+                Clear All
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="output-panel">
+          <h2>Generated Mobile Forensic Prompt</h2>
+          <textarea
+            id="mobilePromptOutput"
+            class="prompt-output"
+            rows="24"
+            readonly
+            placeholder="Your generated smartphone forensic review prompt will appear here."
+          ></textarea>
+
+          <div class="button-group output-actions">
+            <button type="button" class="btn primary-btn" id="copyMobilePromptBtn">
+              Copy Prompt
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="usage-note">
+      <div class="container">
+        <h2>Important Mobile Review Notice</h2>
+        <p>
+          This tool generates a forensic review prompt for the exact smartphone model you provide.
+          It is intended for deep review analysis, reliability inspection, hidden issue detection,
+          and long-term ownership assessment of that specific phone.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Static website • Smartphone review prompt generation only • No live verification</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

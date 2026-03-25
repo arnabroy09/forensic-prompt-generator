@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Prompt Generator</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container">
+      <div class="logo">Forensic Prompt Generator</div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Product Tool</a>
+        <a href="mobile.html">Mobile Tool</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <div class="container">
+        <h1>General Product Forensic Prompt Generator</h1>
+        <p>
+          Select a product category, enter your requirements, and generate a highly
+          professional forensic research prompt for evidence-based best-choice analysis.
+          This tool is designed for prompt creation only and does not perform live product search.
+        </p>
+      </div>
+    </section>
+
+    <section class="generator-section">
+      <div class="container generator-grid">
+        <div class="form-panel">
+          <h2>Enter Your Requirements</h2>
+
+          <form id="productForm">
+            <div class="form-group">
+              <label for="productCategory">Product Category</label>
+              <select id="productCategory" name="productCategory">
+                <option value="">Select a product category</option>
+                <option value="Mobile">Mobile</option>
+                <option value="TV">TV</option>
+                <option value="Refrigerator">Refrigerator</option>
+                <option value="Washing Machine">Washing Machine</option>
+                <option value="Air Conditioner">Air Conditioner</option>
+                <option value="Laptop">Laptop</option>
+                <option value="Tablet">Tablet</option>
+                <option value="Monitor">Monitor</option>
+                <option value="Earbuds">Earbuds</option>
+                <option value="Smartwatch">Smartwatch</option>
+                <option value="Microwave Oven">Microwave Oven</option>
+                <option value="Camera">Camera</option>
+                <option value="Power Bank">Power Bank</option>
+                <option value="Router">Router</option>
+                <option value="Printer">Printer</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="productBudget">Budget</label>
+              <input
+                type="text"
+                id="productBudget"
+                name="productBudget"
+                placeholder="Example: Under 40000 INR"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="preferredBrands">Preferred Brands</label>
+              <input
+                type="text"
+                id="preferredBrands"
+                name="preferredBrands"
+                placeholder="Example: Samsung, LG, Sony"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="avoidBrands">Avoid Brands</label>
+              <input
+                type="text"
+                id="avoidBrands"
+                name="avoidBrands"
+                placeholder="Example: Brand X, Brand Y"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="primaryUsage">Primary Usage</label>
+              <input
+                type="text"
+                id="primaryUsage"
+                name="primaryUsage"
+                placeholder="Example: Family use, gaming, office work, daily home use"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="requiredFeatures">Required Features</label>
+              <textarea
+                id="requiredFeatures"
+                name="requiredFeatures"
+                rows="5"
+                placeholder="Example: Energy efficient, low noise, strong cooling, reliable service support"
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="sizePreference">Size / Capacity / Specification Preference</label>
+              <input
+                type="text"
+                id="sizePreference"
+                name="sizePreference"
+                placeholder="Example: 55-inch, 8kg, 256GB, 500L"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="countryMarket">Country / Market</label>
+              <input
+                type="text"
+                id="countryMarket"
+                name="countryMarket"
+                placeholder="Example: India"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="extraNotes">Extra Notes</label>
+              <textarea
+                id="extraNotes"
+                name="extraNotes"
+                rows="4"
+                placeholder="Any additional requirement or concern"
+              ></textarea>
+            </div>
+
+            <div class="button-group">
+              <button type="button" class="btn primary-btn" id="generateProductPromptBtn">
+                Generate Prompt
+              </button>
+              <button type="reset" class="btn secondary-btn" id="clearProductFormBtn">
+                Clear All
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="output-panel">
+          <h2>Generated Prompt</h2>
+          <textarea
+            id="productPromptOutput"
+            class="prompt-output"
+            rows="24"
+            readonly
+            placeholder="Your generated forensic research prompt will appear here."
+          ></textarea>
+
+          <div class="button-group output-actions">
+            <button type="button" class="btn primary-btn" id="copyProductPromptBtn">
+              Copy Prompt
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="usage-note">
+      <div class="container">
+        <h2>How to Use This Prompt</h2>
+        <p>
+          Copy the generated prompt and paste it into your preferred AI assistant or
+          research platform. This website does not search products on its own; it only
+          creates a structured research prompt based on your input.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Static website • Prompt generation only • No live product search</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
